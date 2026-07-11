@@ -1,0 +1,9 @@
+[project]
+name = "jsample-cli"
+version = "0.1.0"
+description = "Seeded sampling and label balance reports for JSONL datasets"
+authors = [{ name = "Ludvig Nyberg" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+jsample = "jsample.cli:main"
